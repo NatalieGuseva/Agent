@@ -1,0 +1,13 @@
+spring:
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: qwen2.5-coder:7b
+          temperature: 0.2
+          num-predict: 2048
+          keep-alive: 60m
+
+server:
+  port: 8081
